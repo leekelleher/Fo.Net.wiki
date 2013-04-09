@@ -1,4 +1,4 @@
-# Hello World!
+# Hello World! Example
 
 As most programmers will testify, it is customary to begin with a "Hello, World!" example. Here is the XSL-FO document that FO.NET will render as a PDF:
 
